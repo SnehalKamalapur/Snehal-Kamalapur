@@ -22,7 +22,7 @@ Swarm Intelligence · Artificial Intelligence
 - Received Rs. 3 lakh in research funding from BCUD, University of Pune
 
 ## Links
-[Faculty Profile](https://kkwagh.edu.in/engineering/faculty/prof-(dr-)-s-m-kamalapur/213) 
+[Faculty Profile](https://www.kkwagh.edu.in/engineering/faculty-department/s-m-kamalapur/213/1) 
 
 ## Research Profiles
-[Google Scholar](https://scholar.google.com/citations?hl=en&user=SQcPOIsAAAAJ) · [ORCID](https://orcid.org/0000-0002-4125-0749) · [Scopus]https://www.scopus.com/authid/detail.uri?authorId=24461499800
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=SQcPOIsAAAAJ) · [ORCID](https://orcid.org/0000-0002-4125-0749) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=24461499800)
